@@ -1,0 +1,2 @@
+Failed to connect to item catalog database. (Item ID at time of failure: dbFail1337).
+Total revenue of today: 142.46399999999997 SEK
