@@ -62,6 +62,33 @@ public class View
 
         Amount paidAmt = new Amount(500.0);
         contr.pay(saleDTO, paidAmt);
+
+        SaleDTO saleDTO2 = new SaleDTO();
+        contr.startSale(saleDTO2);
+        System.out.println("Sale started.\n");
+
+        ItemDTO itemInfo11 = new ItemDTO();
+        Amount quantity11 = new Amount(5.0);
+        sampleRegisterItem(saleDTO2, itemInfo11, "123abc", quantity11);
+
+        ItemDTO itemInfo22 = new ItemDTO();
+        Amount quantity22 = new Amount(7.0);
+        sampleRegisterItem(saleDTO2, itemInfo22, "123abc", quantity22);
+
+        ItemDTO itemInfo33 = new ItemDTO();
+        Amount quantity33 = new Amount(3.0);
+        sampleRegisterItem(saleDTO2, itemInfo33, "456def", quantity33);
+
+        ItemDTO itemInfoFail22 = new ItemDTO();
+        Amount quantityFail22 = new Amount(3.0);
+        sampleRegisterItem(saleDTO2, itemInfoFail22, "dbFail1337", quantityFail22);
+
+        ItemDTO itemInfoFail222 = new ItemDTO();
+        Amount quantityFail222 = new Amount(3.0);
+        sampleRegisterItem(saleDTO2, itemInfoFail222, "mlg67", quantityFail222);
+
+        Amount paidAmt2 = new Amount(1000.0);
+        contr.pay(saleDTO2, paidAmt2);
     }
 
     /**
